@@ -1,0 +1,135 @@
+@font-face {
+  font-family: "Inter";
+  src: url(../fonts/InterRegular.woff2) format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url(../fonts/InterMedium.woff2) format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url(../fonts/InterBold.woff2) format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  width: 100%;
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background-color: #e3e3e3;
+}
+
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 0 20px;
+  background-color: #FFFFFF;
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1680px;
+  width: 100%;
+  padding: 20px 0;
+  margin: 0 auto;
+}
+
+.logo {
+  cursor: default;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0;
+  color: #0F172A;
+}
+
+.nav-list {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.nav-link {
+  text-decoration: none;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0;
+  color: #64748B;
+  transition: .3s;
+}
+
+.nav-link:hover {
+  color: #728eb6;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.button-search {
+  padding: 0;
+  outline: none;
+  border: 0;
+  cursor: pointer;
+  font-size: 0;
+  background-color: transparent;
+  transition: .3s;
+}
+
+.button-search__icon {
+  height: 24px;
+  width: 24px;
+}
+
+.button-search:hover .button-search__icon {
+  opacity: .8;
+}
+
+.button-start {
+  height: 51px;
+  min-width: 176px;
+  padding: 0;
+  border-radius: 16px;
+  border: 0;
+  outline: none;
+  cursor: pointer;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 51px;
+  letter-spacing: 0;
+  color: #FFFFFF;
+  background-color: #0F172A;
+  transition: .3s;
+}
+
+.button-start:hover {
+  background-color: #1f2f54;
+}
+
+.button-start:active {
+  background-color: #2b4071;
+}
